@@ -30,8 +30,8 @@ I'm a D.Eng. student at Penn State, advised by Dr. Satish M. Srinivasan. My prax
 
 ### Tech stack
 
-**Cloud & pipelines:** GCP · Cloud Run · Pub/Sub · Dataflow · BigQuery · Vertex AI · GitHub Actions
-**Big data:** Docker · Kafka · Spark · Hadoop · MongoDB · DuckDB · SLURM
-**ML & NLP:** RoBERTa · BERTopic · scikit-learn · XAI / SHAP
-**Analysis:** Python · pandas · R · GeoPandas · Streamlit
-**Data sources:** CDC PLACES · AHRQ SDOH · HRSA · O\*NET
+- **Cloud & pipelines:** GCP · Cloud Run · Pub/Sub · Dataflow · BigQuery · Vertex AI · GitHub Actions
+- **Big data:** Docker · Kafka · Spark · Hadoop · MongoDB · DuckDB · SLURM
+- **ML & NLP:** RoBERTa · BERTopic · scikit-learn · XAI / SHAP
+- **Analysis:** Python · pandas · R · GeoPandas · Streamlit
+- **Data sources:** CDC PLACES · AHRQ SDOH · HRSA · O\*NET
