@@ -27,7 +27,7 @@ Open to research collaboration, speaking and conversations about public health d
 ### Recent activity
 
 - **Dec 2026:** Poster, WiDS Philadelphia 2026: *Diagnostic Deserts in America* (Dec 8, Penn State Great Valley)
-- **Nov 2026:** Talk, NJBDA Research Collaboration Forum 2026: *Architectural Patterns and Orchestration Frameworks in Multi-Agentic AI for Healthcare*
+- **Nov 2026:** Talk, NJBDA Research Collaboration Forum 2026: *Architecture Shapes Outcomes: Multi-Agentic AI in Healthcare*
 - **Oct 2026:** Session 16 chair and two papers presented, NABET Annual Conference 2026
 
 ### Tech stack
