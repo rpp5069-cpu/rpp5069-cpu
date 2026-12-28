@@ -6,7 +6,7 @@ I use public health data and AI to map where diagnostic care falls short.
 
 I'm a D.Eng. student at Penn State, advised by Dr. Satish M. Srinivasan. My praxis, **HARVEST-AI** (Harmonizing Audit & Social Determinant Data Sets), combines public data from CDC PLACES, AHRQ and HRSA to find census tracts where high health burden meets a shortage of primary care providers, the places I call *diagnostic deserts*.
 
-🏆 **2025 NABET Best Paper Award:** *Impact of Artificial Intelligence in the Healthcare Sector* (co-authored with Dr. Satish M. Srinivasan and Samir Shah, Drexel University)
+🏆 **2025 NABET Best Paper Award:** *Impact of Artificial Intelligence in Healthcare Sector* (co-authored with Dr. Satish M. Srinivasan and Abhishek Tripathi, The College of New Jersey)
 
 Open to research collaboration, speaking and conversations about public health data, AI and data engineering: [rickeypatel.com/contact](https://rickeypatel.com/contact.html)
 
