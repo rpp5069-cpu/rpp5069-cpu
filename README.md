@@ -16,9 +16,9 @@ I'm a D.Eng. student at Penn State, advised by Dr. Satish M. Srinivasan. My prax
 
 | Project | What it is | Status |
 |---|---|---|
-| **HARVEST-AI** | D.Eng. praxis. Identifies 4,167 diagnostic-desert census tracts across 46 states using CDC PLACES, AHRQ and HRSA data. [Diagnostic Deserts Explorer →](https://rickeypatel.com/diagnostic-deserts.html) | In progress |
+| **HARVEST-AI** | D.Eng. praxis. Identifies 2,628 diagnostic-desert census tracts in 45 states (definition D1: top-quartile chronic-disease burden in a rural primary-care shortage county; CDC PLACES 2025 release; December 2026 analysis). The WiDS poster reports 4,167 tracts under an earlier definition (D0); [see how the counts differ](https://rickeypatel.com/engineering/harvest-ai.html#two-analyses). [Diagnostic Deserts Explorer →](https://rickeypatel.com/diagnostic-deserts.html) | In progress |
 | [**job-pipeline**](https://github.com/rpp5069-cpu/job-pipeline) | GCP-native job postings pipeline: USAJobs + Jooble → Cloud Run → Pub/Sub → Dataflow → BigQuery → Vertex AI AutoML, with O\*NET competency mapping. Includes a Penn State ROAR HPC variant (DuckDB, Streamlit, SLURM). | In production |
-| [**rjld-gcp**](https://github.com/rpp5069-cpu/rjld-gcp) | Religious Job Listings Dataset (RJLD): IRS/Census/SerpAPI pipeline and fine-tuned multi-label RoBERTa classifier with an inter-annotator agreement gate (κ ≥ 0.6). | In production |
+| [**rjld-gcp**](https://github.com/rpp5069-cpu/rjld-gcp) | Religious Job Listings Dataset (RJLD): IRS/Census/SerpAPI pipeline with a weekly live dashboard, and a designed multi-label RoBERTa classifier workflow with an inter-annotator agreement gate (κ ≥ 0.6). | Weekly collection running |
 | [**healthriskai-labs**](https://github.com/rpp5069-cpu/healthriskai-labs) | Graduate healthcare AI capstone built around HealthRiskAI, with fairness audits and explainable AI at every milestone. | Curriculum |
 | [**rickeypatel-site**](https://github.com/rpp5069-cpu/rickeypatel-site) | Source for [rickeypatel.com](https://rickeypatel.com). | Live |
 
